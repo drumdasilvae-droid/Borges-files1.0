@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mundo dos Dinossauros</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#111;
+color:white;
+}
+
+header{
+background:#1a1a1a;
+padding:20px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+height:400px;
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+background:linear-gradient(black,#222);
+}
+
+.hero h1{
+font-size:50px;
+}
+
+section{
+padding:50px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.card{
+background:#222;
+padding:20px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+background:#333;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:10px;
+}
+
+.gallery img{
+width:100%;
+border-radius:10px;
+}
+
+footer{
+background:#000;
+padding:30px;
+text-align:center;
+}
+
+button{
+padding:10px 20px;
+border:none;
+border-radius:5px;
+background:green;
+color:white;
+cursor:pointer;
+}
+
+button:hover{
+background:darkgreen;
+}
+
+form{
+display:flex;
+flex-direction:column;
+gap:10px;
+max-width:400px;
+}
+
+input,textarea{
+padding:10px;
+border:none;
+border-radius:5px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>Mundo dos Dinossauros</h1>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#sobre">Sobre</a>
+<a href="#dinossauros">Dinossauros</a>
+<a href="#galeria">Galeria</a>
+<a href="#curiosidades">Curiosidades</a>
+<a href="#contato">Contato</a>
+</nav>
+
+</header>
+
+<section class="hero" id="home">
+
+<h1>Explore a Era dos Dinossauros</h1>
+
+<p>Descubra criaturas que dominaram a Terra por milhões de anos.</p>
+
+<button>Começar</button>
+
+</section>
+
+<section id="sobre">
+
+<h2>Sobre o Site</h2>
+
+<p>
+Este site é dedicado aos dinossauros e à paleontologia.
+Aqui você pode aprender sobre espécies incríveis
+que viveram no período Mesozóico.
+</p>
+
+<p>
+Dinossauros viveram por mais de 160 milhões de anos
+antes da grande extinção causada pelo impacto de um asteroide.
+</p>
+
+</section>
+
+<section id="dinossauros">
+
+<h2>Dinossauros Famosos</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Tyrannosaurus Rex</h3>
+<p>Um dos maiores predadores terrestres que já existiram.</p>
+</div>
+
+<div class="card">
+<h3>Velociraptor</h3>
+<p>Pequeno mas extremamente inteligente e rápido.</p>
+</div>
+
+<div class="card">
+<h3>Triceratops</h3>
+<p>Herbívoro com três chifres e um grande escudo ósseo.</p>
+</div>
+
+<div class="card">
+<h3>Brachiosaurus</h3>
+<p>Um gigante herbívoro com pescoço enorme.</p>
+</div>
+
+<div class="card">
+<h3>Spinosaurus</h3>
+<p>Possivelmente o maior dinossauro carnívoro.</p>
+</div>
+
+<div class="card">
+<h3>Ankylosaurus</h3>
+<p>Dinossauro blindado com cauda em forma de clava.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="galeria">
+
+<h2>Galeria</h2>
+
+<div class="gallery">
+
+<img src="https://picsum.photos/400?1">
+<img src="https://picsum.photos/400?2">
+<img src="https://picsum.photos/400?3">
+<img src="https://picsum.photos/400?4">
+<img src="https://picsum.photos/400?5">
+<img src="https://picsum.photos/400?6">
+
+</div>
+
+</section>
+
+<section id="curiosidades">
+
+<h2>Curiosidades</h2>
+
+<ul>
+
+<li>Dinossauros viveram entre 230 e 66 milhões de anos atrás.</li>
+
+<li>As aves modernas são descendentes diretas dos dinossauros.</li>
+
+<li>Alguns dinossauros tinham penas.</li>
+
+<li>O maior dinossauro conhecido pode ter sido o Argentinosaurus.</li>
+
+<li>O impacto do asteroide ocorreu há cerca de 66 milhões de anos.</li>
+
+</ul>
+
+</section>
+
+<section id="contato">
+
+<h2>Contato</h2>
+
+<form>
+
+<input type="text" placeholder="Seu nome">
+
+<input type="email" placeholder="Seu email">
+
+<textarea placeholder="Mensagem"></textarea>
+
+<button type="submit">Enviar</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>Site educativo sobre Dinossauros</p>
+
+<p>Feito para estudo de HTML</p>
+
+<p>© 2026</p>
+
+</footer>
+
+<script>
+
+function mensagem(){
+alert("Bem vindo ao mundo dos dinossauros!");
+}
+
+setTimeout(mensagem,2000);
+
+</script>
+
+</body>
+</html>
